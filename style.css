@@ -4,11 +4,11 @@
   box-sizing: border-box;
 }
 body {
-  background-color: #f6f4ef; 
+  background-color: #f1f1ef; 
 }
 
-                 /* Header Section */
-header {
+                      /* Header Section */
+header { 
   display: flex;             
   align-items: center;
   justify-content: space-between;
@@ -21,9 +21,10 @@ header {
   display: flex;
   align-items: center;
   gap: 50px;
+  
 }
 
-              /* Left/Right Font Editing */
+                 /* Left/Right Font Editing */
 .head-left a,
 .head-right a {
     font-family: "Inter", sans-serif;
@@ -34,6 +35,13 @@ header {
    color:rgb(17,17,17);
    cursor: pointer;
 }
+.head-right a:hover{
+  text-decoration: underline;
+}
+.head-left a:hover{
+  text-decoration: underline;
+}
+
 
                  /* header-center*/
 .head-center {
@@ -42,6 +50,7 @@ header {
   font-weight: 400;
   line-height: 31px;
   color:rgb(17,17,17);
+  cursor: pointer;
 }
                    /* Main-text*/
 .res-text{
@@ -55,8 +64,11 @@ header {
     padding: 80px 0px 0px 0px;
     z-index: 1;
     position: relative;
-    
-}                    /* Top-img*/
+}        
+
+
+
+                    /* Top-img*/
 .back-img{
   display: flex;
   flex-direction: row;
@@ -85,12 +97,24 @@ header {
     color: rgb(136, 136, 136);
     font-weight: 500;
 }
-                              /* Grid logo */
+                              /* About Section */
+
+
+                              
+.about-section-white-background{ 
+  background-color: white;
+  margin-top: -450px;
+  position: relative;
+}
+
+
+
 .container{
    display: grid;
-    grid-template-columns: 1fr 2fr;
+   grid-template-columns: 2fr 6fr;
+    
 } 
-                               /* [01]  ABOUT */
+                               /* [01]  ABOUT  Body Start*/
 .left-text{
    display: flex;
    align-content: center;
@@ -105,11 +129,34 @@ header {
 .right-text{
     font-family: "Inter", sans-serif;
     font-weight: 400;
-    font-size: 51px;
-    line-height: 67px;
+    font-size: 41px;
+    line-height: 60px;
     text-decoration: none;
    color:rgb(34, 34, 34);
-   padding: 35px;
+   text-indent: 150px;
+   padding: 100px 40px;
+}  
+                                /* logo images */
+.logo-img{
+  display: flex;
+  justify-content:end;
+  align-items: center;
+  margin: 0 65px;
+  margin-bottom: 0px;
+}
+.logo-img img{
+  border: 1px solid rgb(231, 230, 230);
+  padding: 60px 60px;
+}
+
+.about-section{
+  
+  display: flex;
+  flex-direction: row;
+  justify-content: end;
+  align-items: center;
+  padding: 4%;
+  
 }  
                               /* About sub-heading */ 
 .about-text{
@@ -118,41 +165,21 @@ header {
     line-height: 31px;
     color:rgb(34, 34, 34);
     font-family: "Inter", sans-serif;
+    padding: 20px 100px;
 }
-                                             /* logo images */
-.logo-img{
-   display: grid;
-   grid-template-columns: auto auto auto auto auto auto;
-   gap: 55px;
-   justify-content: end;
-   margin-left: 40%;
-   margin-right: 0;
-   border: 1px solid black;
-   padding: 10px;
-}
-
-.about-section{
-  left: 6%;
-  display: flex;
-  flex-direction: row;
- justify-content: end;
-  align-items: end;
-  padding: 4%;
-}   
-                                  /* button work with us */
+                            /* button work with us */
 .work-butn{
     width: 180px;
     height: 180px;
     border-radius: 50%;
     background: black;
-    color: rgb(150, 1, 1);
-    border: none;
     display: flex;
     justify-content: center;
     align-items: center;
     font-size: 40px;
     cursor: pointer;
 }
+
 .work-butn button{
     background:none;
     border:none;
@@ -160,30 +187,645 @@ header {
     font-size:22px;
     cursor:pointer;
 }
-
-.work-butn:active{
-   color: #000;
+.work-butn:hover button{
+   color: #000000;
 }
-                           /* Portfolio section */
-.portfolio-text h1{
-  font-size: 40px;
+.work-butn:hover{
+  background-color: rgb(233, 233, 233);
+  transition: .3s ease-in-out;
+}
+
+                             /* Portfolio section */
+
+
+ .background-portfolio-color {
+  background-color: white;
+ }     
+
+.portfolio-text{
   display: flex;
-   justify-content: center;
-  align-items: center;
-  padding: 80px;
   text-align: center;
+  margin-top: -3px;
+  padding-top:100px;
+  margin-bottom:100px;
+   margin-right: 120px; 
 }
-.portfolio-text span{
+.port-text1{
+  font-family: Inter, "Inter Placeholder", sans-serif;
+ font-weight: 500;
+  font-size: 12px;
 
-  font-size: 15px;
-  padding: 20px;
+  color: rgb(136, 136, 136);
+  padding: 0px 100px;
 }
+.port-text2{
+  font-family: "Inter" sans-serif;
+ font-size: 51px;
+ font-weight: 400;
+ line-height: 67px;
+ color: black;
+ text-indent: 45px;
+
+}
+                         /* Portfolio 1st 3 images */
 .portfolio__grid {
   display: grid;
-  grid-template-columns: repeat(2, 3fr);
-  gap: 10%;
-  padding: 5px;
+  grid-template-columns: 1fr 1fr;
+  gap: 80px;
+  padding: 10px 100px;
+  cursor: pointer;
 }
+                                 /* Portfolio 1st 3 images hover effect */
+.project-card1 img:hover {
+  object-fit: cover;
+  transition: .5s;
+  filter: grayscale(100%);
+}
+.project-card2 img:hover {
+  object-fit: cover;
+  transition: .5s;
+  filter: grayscale(100%);
+}
+.project-card3 img:hover {
+  object-fit: cover;
+  transition: .5s;
+  filter: grayscale(100%);
+}
+                           
+.project-card1{
+  display: flex;
+  flex-direction: column;
+  grid-row: 1/3;
+}               
+                           /* Portfolio 1st 3 images text styling */
+.project-card1 h3{
+ font-family: Inter, sans-serif;
+ font-size: 19px;
+ color:rgb(17, 17, 17);
+}
+
+.project-card2 h3{
+ font-family: Inter, sans-serif;
+ font-size: 19px;
+ color:rgb(17, 17, 17);
+}
+
+.project-card3 h3{
+ font-family: Inter, sans-serif;
+ font-size: 19px;
+ color:rgb(17, 17, 17);
+}
+.project-card1 span{
+  display: flex;
+  font-family: Inter, "Inter Placeholder", sans-serif;
+  font-size: 10px;
+  color: rgb(136, 136, 136);
+  flex-direction: column;
+  align-items: end;
+}
+.project-card2 span{
+  font-family: Inter, "Inter Placeholder", sans-serif;
+  font-size: 10px;
+  color: rgb(136, 136, 136);
+  display: flex;
+  flex-direction: column;
+  align-items: end;
+}
+.project-card3 span{
+  font-family: Inter, "Inter Placeholder", sans-serif;
+  font-size: 10px;
+  color: rgb(136, 136, 136);
+  display: flex;
+  flex-direction: column;
+  align-items: end;
+}
+
+
+
+                                 /* Portfolio last 3 images */
+.portfolio__grid2{
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 80px;
+  padding: 50px 100px;
+}       
+                                  /* Portfolio last 3 images hover effect */
+
+
+.project-card4 img:hover {
+object-fit: cover;
+  transition: .5s;
+  filter: grayscale(100%);
+}
+
+
+.project-card5 img:hover {
+  object-fit: cover;
+  transition: .5s;
+  filter: grayscale(100%);
+}
+.project-card6 img:hover {
+ object-fit: cover;
+  transition: .5s;
+  filter: grayscale(100%);
+
+}
+
+.project-card4{
+  display: grid;
+  grid-column: 1/3;                                
+}
+                            /* Portfolio last 3 images text styling */
+
+.project-card4 h3{
+ font-family: Inter, sans-serif;
+ font-size: 19px;
+ color:rgb(17, 17, 17);
+}
+.project-card5 h3{
+ font-family: Inter, sans-serif;
+ font-size: 19px;
+ color:rgb(17, 17, 17);
+}
+.project-card6 h3{
+ font-family: Inter, sans-serif;
+ font-size: 19px;
+ color:rgb(17, 17, 17);
+ 
+}
+
+.project-card4 span{ 
+  font-family: Inter, "Inter Placeholder", sans-serif;
+  font-size: 10px;
+  color: rgb(136, 136, 136);
+  display: flex;
+  flex-direction: column;
+  align-items: end;
+}
+.project-card5 span{
+  font-family: Inter, "Inter Placeholder", sans-serif;
+  font-size: 10px;
+  color: rgb(136, 136, 136);
+  display: flex;
+  flex-direction: column;
+  align-items: end;
+}
+.project-card6 span{
+  font-family: Inter, "Inter Placeholder", sans-serif;
+  font-size: 10px;
+  color: rgb(136, 136, 136);
+  display: flex;
+  flex-direction: column;
+  align-items: end;
+}
+                                          /* service section */
+.service-background-color{
+  background-color: rgb(241, 241, 241);
+  
+}
+
 .services-section{
-  background-color: blueviolet;
+ display: flex;
+ justify-content:space-around;
+ padding: 30px;
 }
+
+.section-right{
+  font-family: Inter, sans-serif;
+  font-size: 19px;
+  font-weight: 400;
+  color: rgb(0, 0, 0);
+  text-indent: 75px;
+  padding: 80px 0px 0px 0px;
+}
+.section-left p{
+  font-family: Inter, "Inter Placeholder", sans-serif;
+  font-weight: 500;
+  font-size: 10px;
+  color:rgb(136, 136, 136);
+  padding: 80px 0px 0px 0px;
+}
+
+.section-left h1{
+font-weight: 400;
+font-size: 51px;
+font-family: Inter, sans-serif;
+
+}
+                                            /* service hover */
+
+.container-help{
+    width:350px;
+    height:450px;
+    background:#c5c5c5;
+    position:relative;
+    overflow:hidden;
+}
+.container-help img{
+  margin-top: 80px;
+  margin-left: 70px;
+}
+
+.overlay-service{
+    position:absolute;
+    bottom: 0;
+    width:100%;
+    height:50px;         
+    background:rgb(255, 255, 255);
+    transition:0.3s;
+}
+.container-help:hover .overlay-service{
+  height: 100%;
+}
+
+.text-box1{
+  color: rgb(121, 121, 121);
+  display: flex;
+  justify-content: space-between;
+}
+.text-box1 h1{
+  color: black;
+  font-family: Inter, sans-serif;
+  font-size: 19px;
+  font-weight: 400;
+  line-height: 31px;
+  padding: 10px;
+}
+.text-box1 span{
+ font-size: 10px;
+ font-weight: 500;
+ color: rgb 136, 136, 136;
+  padding: 15px ;
+}
+.help-card p{
+ padding-left: 20px;
+ padding-right: 20px;
+  margin-top:80%;
+  font-family: Inter, sans-serif;
+  font-size: 13px;
+  line-height: 21px;
+  font-weight: 400;
+  color: #000000;
+}
+
+.service-flex{
+  display: flex;
+  justify-content: space-evenly;
+  padding: 80px 0px;
+}
+
+                                            /* FAQS sections */
+
+.FAQs-flex{
+   display: flex;
+    justify-content: space-between;
+    margin-left: 70px;
+    margin-right: 50px;
+}
+
+.flex-right-faq{
+  width: 70%;
+  padding: 100px 0px;
+}
+
+
+.left-services-question{
+  width: 40%;
+}
+
+.right-services-faqs details{
+   background: white;
+    margin-bottom: 10px;
+    padding: 20px;
+}
+
+.right-services-faqs p{
+  font-family: Inter, sans-serif;
+  font-size: 16px;
+  line-height: 26px;
+  font-weight: 400;
+  color: rgb(102, 102, 102);
+}
+
+
+.right-services-faqs summary {
+  cursor: pointer;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-family: Inter, sans-serif;
+  font-size: 17px;
+  font-weight: 500;
+  color: rgb(17, 17, 17);
+}
+
+
+.right-services-faqs summary::after {
+  content: "+";
+  font-size: 22px;
+  font-weight: 300;
+  color: rgb(17, 17, 17);
+}
+
+.right-services-faqs details[open] summary::after {
+  content: "−";
+}
+
+.left-services-question{
+  margin-right: 7%;
+  padding: 100px 0px;
+}
+.left-services-question h1{
+    font-family: Inter, "Inter Placeholder", sans-serif;
+    font-size: 13px;
+    font-weight: 500;
+    color: rgb(136, 136, 136);
+    
+}
+
+.left-services-question span{
+   font-family: Inter, sans-serif;
+   font-size: 14px;
+   line-height: 24px;
+   font-weight: 400;
+   color: rgb(17, 17, 17);
+}            
+
+
+
+
+                                 /* Team section */
+
+.team-background-color{
+  background-color:white;
+}
+
+.team-section{
+  padding: 100px 0px;
+  display: flex;
+  justify-content: space-around;
+}
+.team-left-text h6{
+  font-family: Inter, "Inter Placeholder", sans-serif;
+  font-weight: 500;
+ font-size: 10px;
+ color:rgb(136, 136, 136);
+}
+
+.team-left-text h1{
+  font-family: Inter, sans-serif;
+  font-weight: 400;
+  font-size: 51px;
+
+}
+.team-right-text{
+  font-family: Inter, sans-serif;
+  font-weight: 400;
+  font-size: 19px;
+  color:rgb(17, 17, 17);
+  line-height: 31px;
+  text-indent: 45px;
+}
+
+.horizontal-line{
+  border-top: 1px solid rgb(224, 224, 224);
+  margin: 40px auto;
+  width: 80%;
+  padding: 0px 0px 50px 0px;
+}                                           /* Team Images grid */
+
+.team-grid{
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 50px 50px;
+  padding: 0px 100px;
+  
+}
+.team-member img{
+  background-color: rgb(196, 196, 196);
+  filter: grayscale(100%);
+  
+}
+.team-member h3{
+  font-family: Inter, sans-serif;
+  font-size: 16px;
+  font-weight: 400;
+  color:rgb(17, 17, 17);
+  padding:  5px 0px;
+}
+.team-member p{
+  font-family: Inter, sans-serif;
+  font-size: 16px;
+  font-weight: 400;
+  color: rgb(136, 136, 136);
+  line-height: 26px;
+}
+                                            /* Team background image */
+.team-back-img img{
+  padding: 80px 0px 0px 0px; 
+}
+                                         /* contact grid text division */
+.contact-grid-section{ 
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+ 
+}
+.contact-left-text{
+  padding: 80px 0px 0px 80px;
+}
+.contact-left-text img{
+ margin-bottom: 100px;
+}
+
+.contact-left-text p{
+  font-family: Inter, "Inter Placeholder", sans-serif;
+  font-size: 12px;
+  font-weight: 500;
+  color: rgb(136, 136, 136);
+  padding: 10px 0px;
+}
+.contact-left-text h1{
+  font-family: Inter, sans-serif;
+  font-size: 51px;
+  font-weight: 500;
+  color: rgb(17, 17, 17);
+  line-height: 67px;
+  padding: 0px 0px 50px 0px;
+}
+
+.contact-right-text h3{
+  font-family: Inter, sans-serif;
+  font-size: 24px;
+  font-weight: 400;
+  line-height: 36px;
+  color: rgb(17, 17, 17);
+  padding: 230px 0px 0px 0px;
+  text-indent: 60px;
+ 
+}
+.contact-right-text h1{
+ border-top: 1px solid rgb(226, 226, 226);
+  margin: 40px auto;
+  width: 95%;
+}
+.contact-right-text p{
+  font-family: Inter, sans-serif;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 26px;
+  color: rgb(17, 17, 17);
+  padding: 0px 0px 60px 0px;
+}                                           /* contact section button */
+
+.contact-right-text button{
+  color: rgb(255, 255, 255);
+  border-radius: 100px;
+  padding: 70px 180px;
+  cursor: pointer;
+  background-color: rgb(17, 17, 17);
+  font-family: Inter, sans-serif;
+   border: none;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 26px;
+  
+}
+
+.contact-right-text button:hover{
+  background-color: rgb(209, 208, 208);
+  color: black;
+  transition: 0.3s ease-in-out;
+}
+
+                                    /* footer section */
+
+.footer-section p{
+  font-family: Inter, "Inter Placeholder", sans-serif;
+  font-size: 10px;
+  color:rgb(136, 136, 136);
+  font-weight: 500;
+  padding: 5px 0px;
+} 
+
+.footer-section h1{
+font-family:Inter, sans-serif;
+font-size: 19px;
+font-weight: 400;
+color:rgb(17, 17, 17);
+line-height: 31px;
+padding: 5px 0px;
+}
+.footer-section h3{
+  font-family: Inter, sans-serif;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 26px;
+  color: rgb(17, 17, 17);
+  padding: 5px 0px 40px 0px;
+}
+.footer-section input{
+  background-color: rgb(255, 255, 255);
+  padding: 15px 50px 15px 10px;
+  border: none;
+  font-weight: 500;
+  font-family:Inter;
+  font-size: 16px;
+  line-height: 19px;
+}
+.footer-section button{
+  position: relative;
+  color: rgb(0, 0, 0);
+  padding: 7px;
+  right: 10%;
+  border: none;
+}
+                                            
+.footer-grid{
+  display: flex;
+  justify-content: space-around;
+  margin-top: 120px;
+  
+  
+}
+
+.footer-text h1{
+  font-family: Inter, "Inter Placeholder", sans-serif;
+  font-size: 10px;
+  font-weight: 500;
+  color:rgb(136, 136, 136);
+  line-height: 16px;  
+}
+
+.footer-text span{
+  font-family: Inter, sans-serif;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 33px;
+  color:rgb(17, 17, 17);
+ 
+}
+
+.footer-text-contact h1,h2,h3{
+  font-family: Inter, "Inter Placeholder", sans-serif;
+  font-size: 10px;
+  font-weight: 500;
+  color:rgb(136, 136, 136);
+  
+}
+.footer-text-contact h2,h3{
+  padding: 20px 0px 0px 0px;
+}
+.footer-text-contact h1{
+  padding: 0px 0px 20px 0px;
+}
+
+.footer-text-contact span{
+    font-family: Inter, sans-serif;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 20px;
+  color: rgb(17, 17, 17);
+}
+
+                                               /* footer section text handshake */
+.footer-handshake-text{
+    font-family: sans-serif;
+    font-weight: 600;
+    font-size: 220px;
+    background: linear-gradient(to bottom, #929191 0%, #dfdcdc 45%, #f0f0f0 100%);
+    background-clip: text;
+    color: transparent;
+    margin-left: 100px;
+    margin-top: 50px;
+}
+.footer-end-flex{
+  display: flex;
+  justify-content: space-around;
+  margin: 50px 0px;
+}
+.left-footer-text{
+  font-family: Inter, sans-serif;
+  font-weight: 400;
+  font-size: 13px;
+  line-height: 21px;
+  color:rgb(136, 136, 136);
+}
+.middle-footer-text{
+  font-family: Inter, sans-serif;
+  font-weight: 400;
+  font-size: 13px;
+  line-height: 21px;
+  color:rgb(136, 136, 136);
+}
+.middle-footer-text span{
+  text-decoration: underline;
+}
+
+.right-footer-text{
+  font-family: Inter, sans-serif;
+  font-weight: 400;
+  font-size: 13px;
+  line-height: 21px;
+  color:rgb(136, 136, 136);
+}
+
